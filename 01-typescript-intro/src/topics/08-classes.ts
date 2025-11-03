@@ -1,0 +1,28 @@
+
+
+export class Person {
+    // public name : string;
+    // private address: string;
+
+    constructor(
+        public name: string, 
+        private address: string = 'No address'
+        )
+    {}
+}
+
+export class Hero extends Person{
+    constructor(
+        public alterEgo: string,
+        public age: number,
+        public realName: string
+    ){
+        super(realName, 'New York');
+    }
+}
+
+
+const ironMan = new Hero('Iron Man', 45, 'Tony');
+
+console.log(ironMan);
+
