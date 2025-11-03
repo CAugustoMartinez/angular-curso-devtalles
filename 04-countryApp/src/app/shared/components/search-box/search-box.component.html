@@ -1,0 +1,9 @@
+<!-- (keyup.enter)="emitValue( txtInput.value )" -->
+<input
+  type="text"
+  [placeholder]="placeholder"
+  class="form-control"
+  (keyup)="onKeyPressed(txtInput.value)"
+  [value]="initialValue"
+  #txtInput
+>
